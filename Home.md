@@ -6,6 +6,8 @@ Starting plan
 * checkout replacement of hibernate
 * creating first report URLs
 * first bootstrap and angularjs UI
+* structure by feature
+* every feature has its own service, controller, entity area
 
 Decisions
 
