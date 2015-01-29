@@ -13,3 +13,7 @@ Decisions
 
 * maven vs. gradle vs. ?
 * hibernate vs. ?
+
+Various
+
+* @sebastian, there is a spring boot gradle plugin http://docs.spring.io/spring-boot/docs/current/reference/html/build-tool-plugins-gradle-plugin.html
