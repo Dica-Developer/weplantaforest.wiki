@@ -1,9 +1,9 @@
 # Requirements
 
-* node (we recommend node v0.12.4 and to use nvm)
-* grunt
-* bower
-* yo
+* node (we recommend node v0.12.4 and to use [nvm](https://github.com/creationix/nvm))
+* [grunt](http://gruntjs.com/getting-started)
+* [bower](http://bower.io/)
+* [yo](http://yeoman.io/learning/) (only needed to generate REST api out of RAML)
 
 ## Preperation
 
