@@ -1,6 +1,6 @@
 # Requirements
 
-* node
+* node (we recommend node v0.12.4 and to use nvm)
 * grunt
 * bower
 * yo
