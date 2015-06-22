@@ -13,6 +13,8 @@ Install `grunt-cli`, `bower` and `yo` globally.
 Change dir to `src/main/webapp` to install all dependend files using `npm` and 'bower'.
 `npm install && bower install`
 
+You can shorten this by calling `gradle setupUiDev`in the root folder. This task combines all these steps.
+
 ## Build UI
 We use `grunt` to build and while developing the UI.
 To prepare the UI use the `grunt` default task.
