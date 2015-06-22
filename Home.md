@@ -1,6 +1,6 @@
 Welcome to the weplantaforest wiki!
 
-Used frameworks
+**Used frameworks**
 
 * spring stack, e.g. boot, data, hateoas
 * hibernate
