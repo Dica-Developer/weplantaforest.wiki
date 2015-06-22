@@ -11,4 +11,4 @@ Files that should be served by the web server without preprocessing go under `re
 
 Java source files go under `java` in `main` or `test`.
 
-`src/main/webapp`contains UI related source files?
+`src/main/webapp` contains UI related source files as well 3rd party libraries sources.
