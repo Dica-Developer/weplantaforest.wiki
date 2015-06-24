@@ -21,6 +21,8 @@ public class Project implements Base {
     public void setId(long id) {
         _id = id;
     }
+
+    ...
 }
 ```
 
@@ -51,5 +53,24 @@ public class ProjectController {
         return pagedResource;
     }
 }
+```
 
+```DTO|java
+public class ProjectDto implements BaseDto {
+
+    @Mapping("_id")
+    private Long _id;
+
+    public ProjectDto() {
+    }
+
+    public void setId(Long id) {
+        _id = id;
+    }
+
+    public Long getDtoId() {
+        return _id;
+    }
+
+    ...
 ```
