@@ -1,1 +1,0 @@
-[rest-shell](https://github.com/spring-projects/rest-shell)
