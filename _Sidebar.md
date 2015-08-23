@@ -1,6 +1,6 @@
 ![i plant a tree](https://www.iplantatree.org/gfx/reloaded/logo.jpg)
 
-### Project
+### Project Management
 * [[External Shop Integration: semi integration | External Shop Integration: semi integration]]
 * [[User stories | User stories]]
 
