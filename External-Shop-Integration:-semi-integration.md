@@ -19,4 +19,3 @@ Wichtig dafür wäre das der Shop dafür eine REST-API anbietet.
 
 * https://github.com/opencart/opencart
 * https://github.com/microweber/microweber
-* https://github.com/taggon/FastShop
