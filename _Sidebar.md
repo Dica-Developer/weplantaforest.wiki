@@ -7,9 +7,9 @@
 ***
 
 ### Developer
-Application profiles
-Development knowledge
-Getting started with a domain
-Source code structure
-UI
+[[Application profiles]]
+[[Development knowledge]]
+[[Getting started with a domain]]
+[[Source code structure]]
+[[UI | UI]]
 
