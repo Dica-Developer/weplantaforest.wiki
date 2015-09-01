@@ -12,4 +12,5 @@
 * [[Getting started with a domain]]
 * [[Source code structure]]
 * [[UI | UI]]
+* [[Deployment | Deployment]]
 
