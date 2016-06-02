@@ -1,7 +1,7 @@
 ### Module User
 
 |URL|method|description|more|
-|---|---|---|
+|---|---|---|---|
 |/image/{imageName}|get| | |
 |/image/{imageName}/{width}/{height}|get| | |
 |/simpleDonateTrees|post| | |
