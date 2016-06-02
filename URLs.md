@@ -1,11 +1,11 @@
 ### Module User
 
-|URL|description|more|
+|URL|method|description|more|
 |---|---|---|
-|/image/{imageName}| | |
-|/image/{imageName}/{width}/{height}| | |
-|/simpleDonateTrees| | |
-|/donateTrees| | |
+|/image/{imageName}|get| | |
+|/image/{imageName}/{width}/{height}|get| | |
+|/simpleDonateTrees|post| | |
+|/donateTrees|post| | |
 
 **donateTrees**
 ```json
