@@ -7,7 +7,7 @@
 |/simpleDonateTrees| | |
 |/donateTrees| | |
 
-*donateTrees*
+**donateTrees**
 ```json
 The RequestBody should contain an object in the form of the example below:
 {
