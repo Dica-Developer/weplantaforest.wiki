@@ -5,9 +5,52 @@
 |/image/{imageName}| | |
 |/image/{imageName}/{width}/{height}| | |
 |/simpleDonateTrees| | |
+|/donateTrees| | |
+
+*donateTrees*
+```json
+The RequestBody should contain an object in the form of the example below:
+{
+  "targetPrice": 10000,
+  "actualPrice": 9984,
+  "projects": {
+    "Project 6 von admin": {
+      "plantItems": {
+        "Buche": {
+          "amount": 1,
+          "treePrice": 223
+        },
+        "Birke": {
+          "amount": 1,
+          "treePrice": 511
+        },
+        "Kiefer": {
+          "amount": 12,
+          "treePrice": 570
+        }
+      }
+    },
+    "Project 7 von Johannes": {
+      "plantItems": {
+        "Buche": {
+          "amount": 1,
+          "treePrice": 360
+        },
+        "Birke": {
+          "amount": 1,
+          "treePrice": 179
+        },
+        "Kiefer": {
+          "amount": 1,
+          "treePrice": 429
+        }
+      }
+    }
+  }
+}
+```
 
 **simpleDonateTree**
-
 ```json
 the RequestBody should contain an object in the form of the example below: {
   "targetAmountOfTrees": 10,
