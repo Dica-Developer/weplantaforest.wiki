@@ -6,6 +6,6 @@ Welcome to the weplantaforest wiki!
 * hibernate
 * hsql, mysql
 * gradle
-* grunt
-* angularjs
+* npm
+* react
 * bootstrap
