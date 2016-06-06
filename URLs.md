@@ -24,7 +24,7 @@
 |[/ranking/bestOrgType/{organizationType}?page=0&size=5](#best-organization-type)|get| | |
 |[/ranking/lastPlantedTrees](#last-planted-trees)|get| | |
 |/ranking/bestTeam|get| | |
-|/ranking/bestUserFromTimeRange/{timeRange}|get| | |
+|[/ranking/bestUserFromTimeRange/{timeRange}](#best-user-for-time-range)|get| | |
 
 ### Article Manager
 
@@ -463,4 +463,60 @@ The RequestBody should contain an object in the form of the example below:
 ```
 [back to overview](#module-user)
 
-
+#Best user for time range
+**/ranking/bestUserFromTimeRange/year**
+```json 
+{
+  "0": {
+    "name": "Philipp",
+    "amount": 17145,
+    "co2Saved": null
+  },
+  "1": {
+    "name": "Axl",
+    "amount": 15920,
+    "co2Saved": null
+  },
+  "2": {
+    "name": "Sven",
+    "amount": 14695,
+    "co2Saved": null
+  },
+  "3": {
+    "name": "Christian",
+    "amount": 13470,
+    "co2Saved": null
+  },
+  "4": {
+    "name": "Micha",
+    "amount": 12245,
+    "co2Saved": null
+  },
+  "5": {
+    "name": "Gabor",
+    "amount": 11020,
+    "co2Saved": null
+  },
+  "6": {
+    "name": "Johannes",
+    "amount": 9795,
+    "co2Saved": null
+  },
+  "7": {
+    "name": "Sebastian",
+    "amount": 8570,
+    "co2Saved": null
+  },
+  "8": {
+    "name": "Martin",
+    "amount": 7345,
+    "co2Saved": null
+  },
+  "9": {
+    "name": "admin",
+    "amount": 6130,
+    "co2Saved": null
+  }
+}
+```
+[back to overview](#module-user)
