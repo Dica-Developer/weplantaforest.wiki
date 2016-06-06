@@ -13,7 +13,7 @@
 |---|---|---|---|
 |[/reports/activeProjects?page=0&size=2](#project-overview)|get| | |
 |[/projects/search/name/{projectName}](#project-details)|get| | |
-|/projects/search/name/extended/{projectName}|get| | |
+|[/projects/search/name/extended/{projectName}](#extended-project-details)|get| | |
 |/project/image/{projectName}/{imageName}|get| | |
 |/project/image/{projectName}/{imageName}/{width}/{height}|get| | |
 |---|---|---|---|
@@ -214,18 +214,69 @@ The RequestBody should contain an object in the form of the example below:
 [back to overview](#module-user)
 
 #Project details
-**/projects/search/name/Project 3 von Johannes**
+**/projects/search/name/Project 1 von admin**
 ```json 
 {
-  "projectId": 4,
-  "projectName": "Project 3 von Johannes",
-  "projectImageFileName": "project4.jpg",
+  "projectId": 1,
+  "projectName": "Project 1 von admin",
+  "projectImageFileName": "project1.jpg",
   "description": "dksgny.d, mdfgnmn snfad,ng ,ydfng. ,ydfgnk.<sngdk< sglkbsnglkdfnksghnl<k njdjg nsgyÃ¶< Ã¶gn kl< bsflkjsb gkjs kgs ns< lÃ¶dgksndlkgnÃ¶d<kl dykdyn Ã¶kd Ã¶kshÃ¶<g dysh Ã¶gskgÃ¶s Hskg khoglksg",
   "longitude": 13.607287,
   "latitude": 52.462654,
-  "amountOfMaximumTreesToPlant": 1180,
+  "amountOfMaximumTreesToPlant": 767,
   "amountOfPlantedTrees": 0,
   "active": true
+}
+```
+[back to overview](#module-user)
+
+#Extended project details
+**/projects/search/name/extended/Project 1 von admin**
+```json 
+{
+  "projectReportData": {
+    "projectId": 1,
+    "projectName": "Project 1 von admin",
+    "projectImageFileName": "project1.jpg",
+    "description": "dksgny.d, mdfgnmn snfad,ng ,ydfng. ,ydfgnk.<sngdk< sglkbsnglkdfnksghnl<k njdjg nsgyÃ¶< Ã¶gn kl< bsflkjsb gkjs kgs ns< lÃ¶dgksndlkgnÃ¶d<kl dykdyn Ã¶kd Ã¶kshÃ¶<g dysh Ã¶gskgÃ¶s Hskg khoglksg",
+    "longitude": 13.607287,
+    "latitude": 52.462654,
+    "amountOfMaximumTreesToPlant": 767,
+    "amountOfPlantedTrees": 0,
+    "active": true
+  },
+  "images": [
+    {
+      "title": "image 1",
+      "description": " image description 1",
+      "imageFileName": "project.1jpg",
+      "date": 100000000
+    },
+    {
+      "title": "image 2",
+      "description": " image description 2",
+      "imageFileName": "project.2jpg",
+      "date": 200000000
+    },
+    {
+      "title": "image 3",
+      "description": " image description 3",
+      "imageFileName": "project.3jpg",
+      "date": 300000000
+    },
+    {
+      "title": "image 4",
+      "description": " image description 4",
+      "imageFileName": "project.4jpg",
+      "date": 400000000
+    },
+    {
+      "title": "image 5",
+      "description": " image description 5",
+      "imageFileName": "project.5jpg",
+      "date": 500000000
+    }
+  ]
 }
 ```
 [back to overview](#module-user)
