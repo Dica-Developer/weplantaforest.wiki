@@ -184,7 +184,8 @@ The RequestBody should contain an object in the form of the example below:
 {
   "owner":"Adam",
   "plantedOn":1433688927496,
-  "amount":10,"treeType":"wood",
+  "amount":10,
+  "treeType":"wood",
   "description":"I planted a tree by myself in my garden.",
   "longitude":1.0,
   "latitude":2.0
