@@ -30,7 +30,8 @@
 
 |URL|description|more|
 |---|---|---|
-| | | |
+|[/articles/{articleType}?page=0&size=5](#articles-by-type)|get| |
+|[/reports/article/{articleId}](#paragraphs-from-article)|get| |
 
 # Simple plant proposal
 **/simplePlantProposalForTrees/5**
@@ -584,3 +585,91 @@ The RequestBody should contain an object in the form of the example below:
 }
 ```
 [back to overview](#module-user)
+
+
+***
+#Articles by type
+**/articles/BLOG?page=0&size=5**
+```json 
+{
+  "content": [
+    {
+      "id": 100,
+      "title": "this is article nr 4 from BLOG article",
+      "intro": "this is an article about BLOG",
+      "imageFileName": "test.jpg",
+      "createdOn": 788400000000,
+      "ownerId": 2,
+      "ownerName": "blogManager"
+    },
+    {
+      "id": 99,
+      "title": "this is article nr 3 from BLOG article",
+      "intro": "this is an article about BLOG",
+      "imageFileName": "test.jpg",
+      "createdOn": 630720000000,
+      "ownerId": 1,
+      "ownerName": "articleManager"
+    },
+    {
+      "id": 98,
+      "title": "this is article nr 2 from BLOG article",
+      "intro": "this is an article about BLOG",
+      "imageFileName": "test.jpg",
+      "createdOn": 473040000000,
+      "ownerId": 3,
+      "ownerName": "newsManager"
+    },
+    {
+      "id": 97,
+      "title": "this is article nr 1 from BLOG article",
+      "intro": "this is an article about BLOG",
+      "imageFileName": "test.jpg",
+      "createdOn": 315360000000,
+      "ownerId": 3,
+      "ownerName": "newsManager"
+    },
+    {
+      "id": 96,
+      "title": "this is article nr 0 from BLOG article",
+      "intro": "this is an article about BLOG",
+      "imageFileName": "test.jpg",
+      "createdOn": 157680000000,
+      "ownerId": 1,
+      "ownerName": "articleManager"
+    }
+  ],
+  "totalPages": 1,
+  "totalElements": 5,
+  "last": true,
+  "size": 5,
+  "number": 0,
+  "sort": null,
+  "first": true,
+  "numberOfElements": 5
+}
+```
+[back to overview](#article-manager)
+
+#Paragraphs from article
+**/reports/article/1**
+```json 
+{
+  "0": {
+    "paragraphTitle": "this is the paragraph nr 1",
+    "paragraphText": "this is a paragraph about a lot of blabla(1)",
+    "imageFileName": null
+  },
+  "1": {
+    "paragraphTitle": "this is the paragraph nr 2",
+    "paragraphText": "this is a paragraph about a lot of blabla(2)",
+    "imageFileName": "test.jpg"
+  },
+  "2": {
+    "paragraphTitle": "this is the paragraph nr 3",
+    "paragraphText": "this is a paragraph about a lot of blabla(3)",
+    "imageFileName": null
+  }
+}
+```
+[back to overview](#article-manager)
