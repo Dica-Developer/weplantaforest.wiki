@@ -10,6 +10,7 @@
 |[/simpleDonateTrees](#simple-donate-trees)|post| | |
 |[/plantProposal/{targetedPrice}](#plant-proposal)|get| | |
 |[/donateTrees](#donate-trees)|post| | |
+|[/plantSelf](#self-planted-tree)|post| | |
 |**Projects**||||
 |[/reports/activeProjects?page=0&size=2](#project-overview)|get| | |
 |[/projects/search/name/{projectName}](#project-details)|get| | |
@@ -172,6 +173,21 @@ The RequestBody should contain an object in the form of the example below:
       }
     }
   }
+}
+```
+[back to overview](#module-user)
+
+#Self planted tree
+**/plantSelf**
+```json
+The RequestBody should contain an object in the form of the example below:
+{
+  "owner":"Adam",
+  "plantedOn":1433688927496,
+  "amount":10,"treeType":"wood",
+  "description":"I planted a tree by myself in my garden.",
+  "longitude":1.0,
+  "latitude":2.0
 }
 ```
 [back to overview](#module-user)
