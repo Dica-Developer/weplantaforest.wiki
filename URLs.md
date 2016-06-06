@@ -2,23 +2,23 @@
 
 |URL|method|description|more|
 |---|---|---|---|
+|**Images**||||
 |/image/{imageName}|get| | |
 |/image/{imageName}/{width}/{height}|get| | |
-|---|---|---|---|
+|**Planting**||||
 |[/simplePlantProposalForTrees/{amountOfTrees}](#simple-plant-proposal)|get| | |
 |[/simpleDonateTrees](#simple-donate-trees)|post| | |
-|---|---|---|---|
 |[/plantProposal/{targetedPrice}](#plant-proposal)|get| | |
 |[/donateTrees](#donate-trees)|post| | |
-|---|---|---|---|
+|**Projects**||||
 |[/reports/activeProjects?page=0&size=2](#project-overview)|get| | |
 |[/projects/search/name/{projectName}](#project-details)|get| | |
 |[/projects/search/name/extended/{projectName}](#extended-project-details)|get| | |
 |/project/image/{projectName}/{imageName}|get| | |
 |/project/image/{projectName}/{imageName}/{width}/{height}|get| | |
-|---|---|---|---|
+|**CO2-Report**||||
 |[/reports/co2](#co2-report)|get| | |
-|---|---|---|---|
+|**Rankings**||||
 |[/ranking/bestUser?page=0&size=5](#best-user-ranking)|get| | |
 |[/ranking/lastCreatedUser](#last-created-user)|get| | |
 |[/ranking/bestOrgType/{organizationType}?page=0&size=5](#best-organization-type)|get| | |
