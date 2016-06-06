@@ -22,7 +22,7 @@
 |[/ranking/bestUser?page=0&size=5](#best-user-ranking)|get| | |
 |[/ranking/lastCreatedUser](#last-created-user)|get| | |
 |[/ranking/bestOrgType/{organizationType}?page=0&size=5](#best-organization-type)|get| | |
-|/ranking/lastPlantedTrees|get| | |
+|[/ranking/lastPlantedTrees](#last-planted-trees)|get| | |
 |/ranking/bestTeam|get| | |
 |/ranking/bestUserFromTimeRange/{timeRange}|get| | |
 
@@ -401,6 +401,64 @@ The RequestBody should contain an object in the form of the example below:
   "sort": null,
   "first": true,
   "numberOfElements": 5
+}
+```
+[back to overview](#module-user)
+
+#Last planted trees
+**/ranking/lastPlantedTrees**
+```json 
+{
+  "0": {
+    "name": "Philipp",
+    "amount": 19,
+    "projectName": "Project 10 von Philipp"
+  },
+  "1": {
+    "name": "Axl",
+    "amount": 18,
+    "projectName": "Project 10 von Philipp"
+  },
+  "2": {
+    "name": "Sven",
+    "amount": 17,
+    "projectName": "Project 10 von Philipp"
+  },
+  "3": {
+    "name": "Christian",
+    "amount": 16,
+    "projectName": "Project 9 von Axl"
+  },
+  "4": {
+    "name": "Micha",
+    "amount": 15,
+    "projectName": "Project 9 von Axl"
+  },
+  "5": {
+    "name": "Gabor",
+    "amount": 14,
+    "projectName": "Project 9 von Axl"
+  },
+  "6": {
+    "name": "Johannes",
+    "amount": 13,
+    "projectName": "Project 8 von Sven"
+  },
+  "7": {
+    "name": "Sebastian",
+    "amount": 12,
+    "projectName": "Project 8 von Sven"
+  },
+  "8": {
+    "name": "Martin",
+    "amount": 11,
+    "projectName": "Project 8 von Sven"
+  },
+  "9": {
+    "name": "admin",
+    "amount": 10,
+    "projectName": "Project 7 von Christian"
+  }
 }
 ```
 [back to overview](#module-user)
