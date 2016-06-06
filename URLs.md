@@ -4,10 +4,132 @@
 |---|---|---|---|
 |/image/{imageName}|get| | |
 |/image/{imageName}/{width}/{height}|get| | |
-|/simpleDonateTrees|post| | |
-|/donateTrees|post| | |
+|---|---|---|---|
+|[/simplePlantProposalForTrees/{amountOfTrees}](#simple-plant-proposal)|get| | |
+|[/simpleDonateTrees](#simple-donate-trees)|post| | |
+|---|---|---|---|
+|[/plantProposal/{targetedPrice}](#plant-proposal)|get| | |
+|[/donateTrees](#donate-trees)|post| | |
+|---|---|---|---|
+|[/reports/activeProjects?page=0&size=2](#project-overview)|get| | |
+|[/projects/search/name/{projectName}](#project-details)|get| | |
+|/projects/search/name/extended/{projectName}|get| | |
+|/project/image/{projectName}/{imageName}|get| | |
+|/project/image/{projectName}/{imageName}/{width}/{height}|get| | |
+|---|---|---|---|
+|[/reports/co2](#co2-report)|get| | |
+|---|---|---|---|
+|[/ranking/bestUser?page=0&size=5](#best-user-ranking)|get| | |
+|[/ranking/lastCreatedUser](#last-created-user)|get| | |
+|[/ranking/bestOrgType/{organizationType}?page=0&size=5](#best-organization-type)|get| | |
+|/ranking/lastPlantedTrees|get| | |
+|/ranking/bestTeam|get| | |
+|/ranking/bestUserFromTimeRange/{timeRange}|get| | |
 
-**donateTrees**
+### Article Manager
+
+|URL|description|more|
+|---|---|---|
+| | | |
+
+# Simple plant proposal
+**/simplePlantProposalForTrees/5**
+```json
+{
+  "targetAmountOfTrees": 5,
+  "actualAmountOfTrees": 5,
+  "actualPrice": 2665,
+  "plantItems": [
+    {
+      "treeType": "Birke",
+      "amount": 4,
+      "treePrice": 539,
+      "projectName": "Project 9 von Philipp"
+    },
+    {
+      "treeType": "Buche",
+      "amount": 1,
+      "treePrice": 509,
+      "projectName": "Project 3 von Johannes"
+    }
+  ]
+}
+```
+[back to overview](#module-user)
+
+# Simple donate trees
+**/simpleDonateTree**
+```json
+the RequestBody should contain an object in the form of the example below: 
+{
+  "targetAmountOfTrees": 10,
+  "actualAmountOfTrees": 10,
+  "actualPrice": 4797,
+  "plantItems": [
+    {
+      "treeType": "Kiefer",
+      "amount": 7,
+      "treePrice": 570,
+      "projectName": "Project 6 von admin"
+    },
+    {
+      "treeType": "Buche",
+      "amount": 1,
+      "treePrice": 221,
+      "projectName": "Project 5 von admin"
+    }
+  ]
+}
+```
+[back to overview](#module-user)
+
+
+#Plant proposal
+**/plantProposal/10000**
+```json
+{
+  "targetPrice": 10000,
+  "actualPrice": 9984,
+  "projects": {
+    "Project 6 von admin": {
+      "plantItems": {
+        "Buche": {
+          "amount": 1,
+          "treePrice": 223
+        },
+        "Birke": {
+          "amount": 1,
+          "treePrice": 511
+        },
+        "Kiefer": {
+          "amount": 12,
+          "treePrice": 570
+        }
+      }
+    },
+    "Project 7 von Johannes": {
+      "plantItems": {
+        "Buche": {
+          "amount": 1,
+          "treePrice": 360
+        },
+        "Birke": {
+          "amount": 1,
+          "treePrice": 179
+        },
+        "Kiefer": {
+          "amount": 1,
+          "treePrice": 429
+        }
+      }
+    }
+  }
+}
+```
+[back to overview](#module-user)
+
+#donate trees
+**/donateTrees**
 ```json
 The RequestBody should contain an object in the form of the example below:
 {
@@ -49,32 +171,187 @@ The RequestBody should contain an object in the form of the example below:
   }
 }
 ```
+[back to overview](#module-user)
 
-**simpleDonateTree**
-```json
-the RequestBody should contain an object in the form of the example below: {
-  "targetAmountOfTrees": 10,
-  "actualAmountOfTrees": 10,
-  "actualPrice": 4797,
-  "plantItems": [
+#Project overview
+**/reports/activeProjects?page=0&size=2**
+```json 
+{
+  "content": [
     {
-      "treeType": "Kiefer",
-      "amount": 7,
-      "treePrice": 570,
-      "projectName": "Project 6 von admin"
+      "projectId": 4,
+      "projectName": "Project 3 von Johannes",
+      "projectImageFileName": "project4.jpg",
+      "description": "dksgny.d, mdfgnmn snfad,ng ,ydfng. ,ydfgnk.<sngdk< sglkbsnglkdfnksghnl<k njdjg nsgyÃ¶< Ã¶gn kl< bsflkjsb gkjs kgs ns< lÃ¶dgksndlkgnÃ¶d<kl dykdyn Ã¶kd Ã¶kshÃ¶<g dysh Ã¶gskgÃ¶s Hskg khoglksg",
+      "longitude": 13.607287,
+      "latitude": 52.462654,
+      "amountOfMaximumTreesToPlant": 1180,
+      "amountOfPlantedTrees": 0,
+      "active": true
     },
     {
-      "treeType": "Buche",
-      "amount": 1,
-      "treePrice": 221,
-      "projectName": "Project 5 von admin"
+      "projectId": 6,
+      "projectName": "Project 5 von Micha",
+      "projectImageFileName": "project6.jpg",
+      "description": "dksgny.d, mdfgnmn snfad,ng ,ydfng. ,ydfgnk.<sngdk< sglkbsnglkdfnksghnl<k njdjg nsgyÃ¶< Ã¶gn kl< bsflkjsb gkjs kgs ns< lÃ¶dgksndlkgnÃ¶d<kl dykdyn Ã¶kd Ã¶kshÃ¶<g dysh Ã¶gskgÃ¶s Hskg khoglksg",
+      "longitude": 13.607287,
+      "latitude": 52.462654,
+      "amountOfMaximumTreesToPlant": 532,
+      "amountOfPlantedTrees": 0,
+      "active": true
     }
-  ]
+  ],
+  "last": false,
+  "totalElements": 4,
+  "totalPages": 2,
+  "size": 2,
+  "number": 0,
+  "sort": null,
+  "first": true,
+  "numberOfElements": 2
 }
 ```
+[back to overview](#module-user)
 
-### Article Manager
+#Project details
+**/projects/search/name/Project 3 von Johannes**
+```json 
+{
+  "projectId": 4,
+  "projectName": "Project 3 von Johannes",
+  "projectImageFileName": "project4.jpg",
+  "description": "dksgny.d, mdfgnmn snfad,ng ,ydfng. ,ydfgnk.<sngdk< sglkbsnglkdfnksghnl<k njdjg nsgyÃ¶< Ã¶gn kl< bsflkjsb gkjs kgs ns< lÃ¶dgksndlkgnÃ¶d<kl dykdyn Ã¶kd Ã¶kshÃ¶<g dysh Ã¶gskgÃ¶s Hskg khoglksg",
+  "longitude": 13.607287,
+  "latitude": 52.462654,
+  "amountOfMaximumTreesToPlant": 1180,
+  "amountOfPlantedTrees": 0,
+  "active": true
+}
+```
+[back to overview](#module-user)
 
-|URL|description|more|
-|---|---|---|
-| | | |
+# CO2 Report
+**/reports/co2**
+```json 
+{
+  "treesCount": 142500,
+  "co2": 114963.4341336833
+}
+```
+[back to overview](#module-user)
+
+# best user ranking
+**/ranking/bestUser?page=0&size=5**
+```json 
+{
+  "content": [
+    {
+      "name": "Philipp",
+      "amount": 21000,
+      "co2Saved": 16935.220294464114
+    },
+    {
+      "name": "Axl",
+      "amount": 19500,
+      "co2Saved": 15725.561701974526
+    },
+    {
+      "name": "Sven",
+      "amount": 18000,
+      "co2Saved": 14523.801479545782
+    },
+    {
+      "name": "Christian",
+      "amount": 16500,
+      "co2Saved": 13316.46593706305
+    },
+    {
+      "name": "Micha",
+      "amount": 15000,
+      "co2Saved": 12105.87812461676
+    }
+  ],
+  "last": false,
+  "totalElements": 10,
+  "totalPages": 2,
+  "size": 5,
+  "number": 0,
+  "sort": null,
+  "first": true,
+  "numberOfElements": 5
+}
+```
+[back to overview](#module-user)
+
+# last created user
+/ranking/lastCreatedUser
+```json 
+ {
+  "0": {
+    "name": "Christian",
+    "date": null,
+    "time": null
+  },
+  "1": {
+    "name": "Micha",
+    "date": null,
+    "time": null
+  },
+  "2": {
+    "name": "Philipp",
+    "date": null,
+    "time": null
+  },
+  "3": {
+    "name": "Axl",
+    "date": null,
+    "time": null
+  }
+}
+```
+[back to overview](#module-user)
+
+# best organization type
+/ranking/bestOrgType/0?page=0&size=5
+```json 
+{
+  "content": [
+    {
+      "name": "Philipp",
+      "amount": 21000,
+      "co2Saved": 16935.245130656604
+    },
+    {
+      "name": "Axl",
+      "amount": 19500,
+      "co2Saved": 15725.584764153265
+    },
+    {
+      "name": "Sven",
+      "amount": 18000,
+      "co2Saved": 14523.822779294067
+    },
+    {
+      "name": "Christian",
+      "amount": 16500,
+      "co2Saved": 13316.485466204433
+    },
+    {
+      "name": "Micha",
+      "amount": 15000,
+      "co2Saved": 12105.895878381654
+    }
+  ],
+  "last": false,
+  "totalElements": 10,
+  "totalPages": 2,
+  "size": 5,
+  "number": 0,
+  "sort": null,
+  "first": true,
+  "numberOfElements": 5
+}
+```
+[back to overview](#module-user)
+
+
