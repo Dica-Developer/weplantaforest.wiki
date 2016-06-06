@@ -23,7 +23,7 @@
 |[/ranking/lastCreatedUser](#last-created-user)|get| | |
 |[/ranking/bestOrgType/{organizationType}?page=0&size=5](#best-organization-type)|get| | |
 |[/ranking/lastPlantedTrees](#last-planted-trees)|get| | |
-|/ranking/bestTeam|get| | |
+|[/ranking/bestTeam?page=0&size=3](#best-teams)|get| | |
 |[/ranking/bestUserFromTimeRange/{timeRange}](#best-user-for-time-range)|get| | |
 
 ### Article Manager
@@ -462,6 +462,40 @@ The RequestBody should contain an object in the form of the example below:
 }
 ```
 [back to overview](#module-user)
+
+#Best teams
+**/ranking/bestTeam?page=0&size=3**
+```json 
+{
+  "content": [
+    {
+      "name": "Team 3",
+      "amount": 58500,
+      "co2Saved": 241.6482538470963
+    },
+    {
+      "name": "Team 2",
+      "amount": 45000,
+      "co2Saved": 185.95688021468573
+    },
+    {
+      "name": "Team 1",
+      "amount": 31500,
+      "co2Saved": 130.14394006070935
+    }
+  ],
+  "totalPages": 1,
+  "totalElements": 3,
+  "last": true,
+  "size": 3,
+  "number": 0,
+  "sort": null,
+  "first": true,
+  "numberOfElements": 3
+}
+```
+[back to overview](#module-user)
+
 
 #Best user for time range
 **/ranking/bestUserFromTimeRange/year**
