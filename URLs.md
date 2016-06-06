@@ -339,24 +339,54 @@ The RequestBody should contain an object in the form of the example below:
 ```json 
  {
   "0": {
-    "name": "Christian",
-    "date": null,
-    "time": null
+    "name": "admin",
+    "date": "07.06.2015",
+    "time": "11:39:08"
   },
   "1": {
-    "name": "Micha",
-    "date": null,
-    "time": null
+    "name": "Martin",
+    "date": "07.06.2014",
+    "time": "11:39:08"
   },
   "2": {
-    "name": "Philipp",
-    "date": null,
-    "time": null
+    "name": "Sebastian",
+    "date": "07.06.2013",
+    "time": "11:39:08"
   },
   "3": {
+    "name": "Johannes",
+    "date": "07.06.2012",
+    "time": "11:39:08"
+  },
+  "4": {
+    "name": "Gabor",
+    "date": "08.06.2011",
+    "time": "11:39:08"
+  },
+  "5": {
+    "name": "Micha",
+    "date": "08.06.2010",
+    "time": "11:39:08"
+  },
+  "6": {
+    "name": "Christian",
+    "date": "08.06.2009",
+    "time": "11:39:08"
+  },
+  "7": {
+    "name": "Sven",
+    "date": "08.06.2008",
+    "time": "11:39:08"
+  },
+  "8": {
     "name": "Axl",
-    "date": null,
-    "time": null
+    "date": "09.06.2007",
+    "time": "11:39:08"
+  },
+  "9": {
+    "name": "Philipp",
+    "date": "09.06.2006",
+    "time": "11:39:08"
   }
 }
 ```
