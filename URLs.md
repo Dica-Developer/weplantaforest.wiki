@@ -32,6 +32,8 @@
 |---|---|---|
 |[/articles/{articleType}?page=0&size=5](#articles-by-type)|get| |
 |[/reports/article/{articleId}](#paragraphs-from-article)|get| |
+|/article/image/{articleId}/{imageName}|get| |
+|/article/image/{articleId}/{imageName}/{width}/{height}|get| |
 
 # Simple plant proposal
 **/simplePlantProposalForTrees/5**
