@@ -29,6 +29,8 @@
 |**Planted trees**||||
 |[/tree/{id}](#get-planted-tree-by-id)|get| | |
 |[/trees?page=0&size=2](#get-planted-trees-by-page-request)|get| | |
+|[/trees/owner/{ownerId}?page=0&size=2](#get-planted-trees-by-owner-id)|get| | |
+|[/trees/project/{projectId}?page=0&size=2](#get-planted-trees-by-project-id)|get| | |
 
 ### Article Manager
 
@@ -674,6 +676,115 @@ The RequestBody should contain an object in the form of the example below:
       "latitude": 1,
       "submittedOn": 0,
       "plantedOn": 1465294431061,
+      "description": null,
+      "owner": {
+        "name": "Martin"
+      },
+      "treeType": {
+        "name": "Kiefer"
+      }
+    }
+  ]
+}
+```
+[back to overview](#module-user)
+
+#Get planted trees by owner id
+**/trees/owner/1?page=0&size=2**
+```json 
+{
+  "totalElements": 1500,
+  "totalPages": 750,
+  "numberOfElements": 2,
+  "sort": [
+    {
+      "direction": "DESC",
+      "property": "plantedOn",
+      "ignoreCase": false,
+      "nullHandling": "NATIVE",
+      "ascending": false
+    }
+  ],
+  "last": false,
+  "first": true,
+  "content": [
+    {
+      "id": 1,
+      "amount": 0,
+      "longitude": 0,
+      "latitude": 0,
+      "submittedOn": 0,
+      "plantedOn": 1465303088506,
+      "description": null,
+      "owner": {
+        "name": "admin"
+      },
+      "treeType": {
+        "name": "Buche"
+      }
+    },
+    {
+      "id": 11,
+      "amount": 10,
+      "longitude": 10,
+      "latitude": 10,
+      "submittedOn": 0,
+      "plantedOn": 1465293088506,
+      "description": null,
+      "owner": {
+        "name": "admin"
+      },
+      "treeType": {
+        "name": "Default"
+      }
+    }
+  ]
+}
+```
+[back to overview](#module-user)
+
+
+#Get planted trees by project id
+**/trees/project/1?page=0&size=2**
+```json 
+{
+  "totalElements": 1500,
+  "totalPages": 750,
+  "numberOfElements": 2,
+  "sort": [
+    {
+      "direction": "DESC",
+      "property": "plantedOn",
+      "ignoreCase": false,
+      "nullHandling": "NATIVE",
+      "ascending": false
+    }
+  ],
+  "last": false,
+  "first": true,
+  "content": [
+    {
+      "id": 1,
+      "amount": 0,
+      "longitude": 0,
+      "latitude": 0,
+      "submittedOn": 0,
+      "plantedOn": 1465303088506,
+      "description": null,
+      "owner": {
+        "name": "admin"
+      },
+      "treeType": {
+        "name": "Buche"
+      }
+    },
+    {
+      "id": 2,
+      "amount": 1,
+      "longitude": 1,
+      "latitude": 1,
+      "submittedOn": 0,
+      "plantedOn": 1465302088506,
       "description": null,
       "owner": {
         "name": "Martin"
