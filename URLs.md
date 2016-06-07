@@ -26,6 +26,9 @@
 |[/ranking/lastPlantedTrees](#last-planted-trees)|get| | |
 |[/ranking/bestTeam?page=0&size=3](#best-teams)|get| | |
 |[/ranking/bestUserFromTimeRange/{timeRange}](#best-user-for-time-range)|get| | |
+|**Planted trees**||||
+|[/tree/{id}](#get-planted-tree-by-id)|get| | |
+|[/trees?page=0&size=2](#get-planted-trees-by-page-request)|get| | |
 
 ### Article Manager
 
@@ -609,6 +612,80 @@ The RequestBody should contain an object in the form of the example below:
 ```
 [back to overview](#module-user)
 
+#Get planted tree by id
+**/tree/1**
+```json 
+{
+  "id": 1,
+  "amount": 0,
+  "longitude": 0,
+  "latitude": 0,
+  "submittedOn": 0,
+  "plantedOn": 1465295431061,
+  "description": null,
+  "owner": {
+    "name": "admin"
+  },
+  "treeType": {
+    "name": "Buche"
+  }
+}
+```
+[back to overview](#module-user)
+
+#Get planted trees by page request
+**/trees?page=0&size=2**
+```json 
+{
+  "totalElements": 15000,
+  "totalPages": 7500,
+  "numberOfElements": 2,
+  "sort": [
+    {
+      "direction": "DESC",
+      "property": "plantedOn",
+      "ignoreCase": false,
+      "nullHandling": "NATIVE",
+      "ascending": false
+    }
+  ],
+  "last": false,
+  "first": true,
+  "content": [
+    {
+      "id": 1,
+      "amount": 0,
+      "longitude": 0,
+      "latitude": 0,
+      "submittedOn": 0,
+      "plantedOn": 1465295431061,
+      "description": null,
+      "owner": {
+        "name": "admin"
+      },
+      "treeType": {
+        "name": "Buche"
+      }
+    },
+    {
+      "id": 2,
+      "amount": 1,
+      "longitude": 1,
+      "latitude": 1,
+      "submittedOn": 0,
+      "plantedOn": 1465294431061,
+      "description": null,
+      "owner": {
+        "name": "Martin"
+      },
+      "treeType": {
+        "name": "Kiefer"
+      }
+    }
+  ]
+}
+```
+[back to overview](#module-user)
 
 ***
 #Articles by type
