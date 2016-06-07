@@ -181,14 +181,18 @@ The RequestBody should contain an object in the form of the example below:
 **/plantSelf**
 ```json
 The RequestBody should contain an object in the form of the example below:
-{
-  "owner":"Adam",
-  "plantedOn":1433688927496,
-  "amount":10,
-  "treeType":"wood",
-  "description":"I planted a tree by myself in my garden.",
-  "longitude":1.0,
-  "latitude":2.0
+{  
+  "amount": 10,  
+  "longitude": 1.0, 
+  "latitude": 2.0, 
+  "plantedOn": 100000, 
+  "description": "description", 
+  "owner": { 
+    "id": 1 
+  },
+  "treeType": {
+    "id": 1
+  }
 }
 ```
 [back to overview](#module-user)
