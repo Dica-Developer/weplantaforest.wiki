@@ -31,6 +31,8 @@
 |[/trees?page=0&size=2](#get-planted-trees-by-page-request)|get| | |
 |[/trees/owner/{ownerId}?page=0&size=2](#get-planted-trees-by-owner-id)|get| | |
 |[/trees/project/{projectId}?page=0&size=2](#get-planted-trees-by-project-id)|get| | |
+|**Certificates**||||
+|[/certificate/search/{certificateNumber}](#get-trees-by-certificate-number)|get| | |
 
 ### Article Manager
 
@@ -739,7 +741,6 @@ The RequestBody should contain an object in the form of the example below:
 ```
 [back to overview](#module-user)
 
-
 #Get planted trees by project id
 **/trees/project/1?page=0&size=2**
 ```json 
@@ -794,6 +795,29 @@ The RequestBody should contain an object in the form of the example below:
 ```
 [back to overview](#module-user)
 
+
+#Get trees by certificate number
+**/certificate/search/1.0-0**
+```json 
+{
+ "0": {
+    "id": 1,
+    "amount": 0,
+    "longitude": 0,
+    "latitude": 0,
+    "submittedOn": 0,
+    "plantedOn": 1465846768875,
+    "description": null,
+    "owner": {
+      "name": "admin"
+    },
+    "treeType": {
+      "name": "Buche"
+    }
+  }
+}
+```
+[back to overview](#module-user)
 ***
 #Articles by type
 **/articles/BLOG?page=0&size=5**
