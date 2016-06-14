@@ -34,6 +34,8 @@
 |**Certificates**||||
 |[/certificate/search/{certificateNumber}](#get-trees-by-certificate-number)|get| | |
 |[/certificate/create](#create-certificate-pdf)|get| | |
+|**Carts**||||
+|[/carts/search/short/{userId}](#search-carts-short-view)|get| | |
 
 ### Article Manager
 
@@ -829,6 +831,21 @@ The RequestBody should contain an object in the form of the example below:
   "userId":1,
   "text":"blabla",
   "cartIds":[1]
+}
+```
+[back to overview](#module-user)
+
+
+#Search carts short view
+**/carts/search/short/1**
+```json 
+{
+  "0": {
+    "id": 1,
+    "timeStamp": null,
+    "treeCount": 2,
+    "totalPrice": 4
+  }
 }
 ```
 [back to overview](#module-user)
