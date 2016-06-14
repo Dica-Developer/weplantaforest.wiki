@@ -33,6 +33,7 @@
 |[/trees/project/{projectId}?page=0&size=2](#get-planted-trees-by-project-id)|get| | |
 |**Certificates**||||
 |[/certificate/search/{certificateNumber}](#get-trees-by-certificate-number)|get| | |
+|[/certificate/create](#create-certificate-pdf)|get| | |
 
 ### Article Manager
 
@@ -815,6 +816,19 @@ The RequestBody should contain an object in the form of the example below:
       "name": "Buche"
     }
   }
+}
+```
+[back to overview](#module-user)
+
+
+#Create certificate PDF
+**/certificate/create**
+```json 
+The RequestBody should contain an object in the form of the example below:
+{
+  "userId":1,
+  "text":"blabla",
+  "cartIds":[1]
 }
 ```
 [back to overview](#module-user)
