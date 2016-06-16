@@ -36,6 +36,8 @@
 |[/certificate/create](#create-certificate-pdf)|get| | |
 |**Carts**||||
 |[/carts/search/short/{userId}](#search-carts-short-view)|get| | |
+|**Project offer**||||
+|[/project/offer](#project-offer)|post| | |
 
 ### Article Manager
 
@@ -846,6 +848,29 @@ The RequestBody should contain an object in the form of the example below:
     "treeCount": 2,
     "totalPrice": 4
   }
+}
+```
+[back to overview](#module-user)
+
+#Project offer
+**/project/offer**
+```json 
+The RequestBody should contain an object in the form of the example below:
+(empty fields are optional, filled ones are mandatory)
+{
+  "userId": "",
+  "first": "",
+  "name": "Wurst",
+  "mail": "hans.wurst@daundort.de",
+  "location": "da und dort",
+  "size": "1m²",
+  "owner": "Wurst Hans",
+  "afforestation": true,
+  "purpose": "",
+  "selling": true,
+  "leasing": false,
+  "lease": "",
+  "comment": "",
 }
 ```
 [back to overview](#module-user)
