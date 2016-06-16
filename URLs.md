@@ -38,6 +38,9 @@
 |[/carts/search/short/{userId}](#search-carts-short-view)|get| | |
 |**Project offer**||||
 |[/project/offer](#project-offer)|post| | |
+|**Gifts**||||
+|[/gift/search/consignor/{userId}](#gifts-by-consignor)|get| | |
+|[/gift/search/recipient/{userId}](#gifts-by-recipient)|get| | |
 
 ### Article Manager
 
@@ -871,6 +874,46 @@ The RequestBody should contain an object in the form of the example below:
   "leasing": false,
   "lease": "",
   "comment": "",
+}
+```
+[back to overview](#module-user)
+
+#Gifts by consignor
+**/gift/search/consignor/1**
+```json 
+{
+  "0": {
+    "consignor": {
+      "name": "admin"
+    },
+    "recipient": {
+      "name": "Philipp"
+    },
+    "code": {
+      "code": "RTWB-VVAA-VV6A-GAMB"
+    },
+    "status": "REDEEMED"
+  }
+}
+```
+[back to overview](#module-user)
+
+#Gifts by recipient
+**/gift/search/recipient/1**
+```json 
+{
+  "0": {
+    "consignor": {
+      "name": "Philipp"
+    },
+    "recipient": {
+      "name": "admin"
+    },
+    "code": {
+      "code": "ESRK-44UU-44XU-XMBB"
+    },
+    "status": "REDEEMED"
+  }
 }
 ```
 [back to overview](#module-user)
