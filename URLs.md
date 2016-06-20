@@ -81,6 +81,7 @@
 ```json
 the RequestBody should contain an object in the form of the example below: 
 {
+  "userId": 1
   "targetAmountOfTrees": 10,
   "actualAmountOfTrees": 10,
   "actualPrice": 4797,
@@ -152,6 +153,7 @@ the RequestBody should contain an object in the form of the example below:
 ```json
 The RequestBody should contain an object in the form of the example below:
 {
+  "userId": 1
   "targetPrice": 10000,
   "actualPrice": 9984,
   "projects": {
