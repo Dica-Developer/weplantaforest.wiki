@@ -41,6 +41,8 @@
 |**Gifts**||||
 |[/gift/search/consignor/{userId}](#gifts-by-consignor)|get| | |
 |[/gift/search/recipient/{userId}](#gifts-by-recipient)|get| | |
+|[/gift/create](#create-gift)|post| | |
+|[/gift/pdf](#create-pdf-for-gift)|get| | |
 
 ### Article Manager
 
@@ -81,7 +83,7 @@
 ```json
 the RequestBody should contain an object in the form of the example below: 
 {
-  "userId": 1
+  "userId": 1,
   "targetAmountOfTrees": 10,
   "actualAmountOfTrees": 10,
   "actualPrice": 4797,
@@ -153,7 +155,7 @@ the RequestBody should contain an object in the form of the example below:
 ```json
 The RequestBody should contain an object in the form of the example below:
 {
-  "userId": 1
+  "userId": 1,
   "targetPrice": 10000,
   "actualPrice": 9984,
   "projects": {
@@ -919,6 +921,60 @@ The RequestBody should contain an object in the form of the example below:
 }
 ```
 [back to overview](#module-user)
+
+#Create gift
+**/gift/create**
+```json
+The RequestBody should contain an object in the form of the example below:
+{
+  "userId": 1,
+  "targetPrice": 10000,
+  "actualPrice": 9984,
+  "projects": {
+    "Project 6 von admin": {
+      "plantItems": {
+        "Buche": {
+          "amount": 1,
+          "treePrice": 223
+        },
+        "Birke": {
+          "amount": 1,
+          "treePrice": 511
+        },
+        "Kiefer": {
+          "amount": 12,
+          "treePrice": 570
+        }
+      }
+    },
+    "Project 7 von Johannes": {
+      "plantItems": {
+        "Buche": {
+          "amount": 1,
+          "treePrice": 360
+        },
+        "Birke": {
+          "amount": 1,
+          "treePrice": 179
+        },
+        "Kiefer": {
+          "amount": 1,
+          "treePrice": 429
+        }
+      }
+    }
+  }
+}
+```
+[back to overview](#module-user)
+
+#Create PDF for gift
+**/gift/pdf**
+
+The HTTP Request needs a RequestParam **giftId**.
+
+[back to overview](#module-user)
+
 ***
 #Articles by type
 **/articles/BLOG?page=0&size=5**
