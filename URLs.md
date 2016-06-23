@@ -45,6 +45,8 @@
 |[/gift/pdf](#create-pdf-for-gift)|get| | |
 |**Abos**||||
 |[/abo/search/{userId}](#abos-by-user)|get| | |
+|[/abo/create](#create-abo)|post| | |
+|[/abo/edit](#edit-abo)|post| | |
 
 ### Article Manager
 
@@ -971,6 +973,15 @@ The RequestBody should contain an object in the form of the example below:
 [back to overview](#module-user)
 
 
+#Create PDF for gift
+**/gift/pdf**
+
+The HTTP Request needs a RequestParam **giftId**.
+
+[back to overview](#module-user)
+
+
+
 #Abos by user
 **/abo/search/5**
 ```json
@@ -987,11 +998,43 @@ The RequestBody should contain an object in the form of the example below:
 ```
 [back to overview](#module-user)
 
-#Create PDF for gift
-**/gift/pdf**
 
-The HTTP Request needs a RequestParam **giftId**.
+#Create abo
+**/abo/create**
+```json
+The RequestBody should contain an object in the form of the example below:
+{
+  "amount":1,
+  "period":"WEEKLY",
+  "plantBag":{
+    "userId":1,
+    "targetPrice":0,
+    "actualPrice":0,
+    "projects":{
+    "Project A":{
+    "plantItems":{
+      "wood":{
+      "amount":3,
+      "treePrice":300
+          }
+        }
+      }
+    }
+  }
+}
+```
+[back to overview](#module-user)
 
+#Edit abo
+**/abo/edit**
+```json
+The RequestBody should contain an object in the form of the example below:
+{
+  "aboId":2,
+  "amount":3,
+  "period":"MONTHLY"
+}
+```
 [back to overview](#module-user)
 
 ***
