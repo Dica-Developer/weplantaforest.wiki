@@ -47,6 +47,7 @@
 |[/abo/search/{userId}](#abos-by-user)|get| | |
 |[/abo/create](#create-abo)|post| | |
 |[/abo/edit](#edit-abo)|post| | |
+|[/abo/cancel](#cancel-abo)|post| | |
 
 ### Article Manager
 
@@ -1035,6 +1036,14 @@ The RequestBody should contain an object in the form of the example below:
   "period":"MONTHLY"
 }
 ```
+[back to overview](#module-user)
+
+
+#Cancel abo
+**/abo/cancel**
+
+The HTTP Request needs a RequestParam **aboId**.
+
 [back to overview](#module-user)
 
 ***
