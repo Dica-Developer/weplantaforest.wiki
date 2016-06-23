@@ -43,6 +43,8 @@
 |[/gift/search/recipient/{userId}](#gifts-by-recipient)|get| | |
 |[/gift/create](#create-gift)|post| | |
 |[/gift/pdf](#create-pdf-for-gift)|get| | |
+|**Abos**||||
+|[/abo/search/{userId}](#abos-by-user)|get| | |
 
 ### Article Manager
 
@@ -963,6 +965,23 @@ The RequestBody should contain an object in the form of the example below:
         }
       }
     }
+  }
+}
+```
+[back to overview](#module-user)
+
+
+#Abos by user
+**/abo/search/5**
+```json
+{
+  "0": {
+    "id": 1,
+    "amount": 1,
+    "period": "WEEKLY",
+    "timeStamp": 1466708653414,
+    "last": null,
+    "active": true
   }
 }
 ```
