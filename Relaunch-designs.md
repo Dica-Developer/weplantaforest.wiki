@@ -26,3 +26,4 @@ https://github.com/Dica-Developer/weplantaforest/blob/gh-pages/IPAT_Relaunch_201
 
 #Gift | Certificate | Receipt
 
+https://github.com/Dica-Developer/weplantaforest/blob/gh-pages/IPAT_Spendenqu_Zertifikat_Gutschein_E.pdf
