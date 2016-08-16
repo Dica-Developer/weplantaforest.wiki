@@ -5,10 +5,7 @@
 ## Preperation
 
 You need to have `node` installed on your system.
-Install `grunt-cli`, `bower` and `yo` globally.
-`npm install -g yo grunt-cli bower`
-Change dir to `src/main/webapp` to install all dependend files using `npm` and 'bower'.
-`npm install && bower install`
+Run `npm install` in the ui sub project.
 
 You can shorten this by calling `gradle setupUiDev`in the root folder. This task combines all these steps.
 
