@@ -16,16 +16,11 @@ Change dir to `src/main/webapp` to install all dependend files using `npm` and '
 You can shorten this by calling `gradle setupUiDev`in the root folder. This task combines all these steps.
 
 ## Build UI
-We use `grunt` to build and while developing the UI.
+We use `npm` to build and while developing the UI.
 To prepare the UI use the `grunt` default task.
-`grunt` or `grunt default`
-This task compiles all necessary files and copies the files to `src/main/resources/static`
+`npm run build` in the UI sub modules.
 
 ## Dev UI
 While developing UI use
-`grunt serve`
+`npm run dev`
 to start a tmp server which will serve the source files.
-
-## Test UI
-To start unit test.
-`grunt test`
